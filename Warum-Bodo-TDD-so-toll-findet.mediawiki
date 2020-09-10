@@ -34,6 +34,8 @@ Denn dann ist TDD:
 
 Wer sich an so einem "dicken Brett" mit TDD versuchen will, der muss schon sehr TDD-Sattelfest sein und die Randbedingungen (Zeit, Geld) müssen außerdem noch stimmen. 
 
+=== Die Wette ===
+
 Ich möchte mit euch eine Wette abschließen:
 
 Ich wette, dass es keinem von euch gelingt im großen weiten Internet eine Empfehlung eines SWentwickler, der sich ernsthaft und tief mit TDD auseinandergesetzt hat, zu finden, die bei neuen (größeren, nichttrivialen) Projekten ausdrücklich von TDD abrät.
