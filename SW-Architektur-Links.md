@@ -1,0 +1,1 @@
+https://blog.pragmaticengineer.com/software-architecture-is-overrated/
