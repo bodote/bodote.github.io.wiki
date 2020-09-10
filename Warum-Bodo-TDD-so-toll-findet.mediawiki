@@ -2,7 +2,7 @@ Vorweg eine Frage: Sind wir uns einig, dass Unittest mit angemessener Testabdeck
 
 Gut, dann ist  diese Hürde ja schon mal  aus dem Weg geräumt.
 
-===Meine Motivation TDD wo immer erlaubt und möglich einzusetzen ist folgende:===
+=== Meine Motivation TDD wo immer erlaubt und möglich einzusetzen ist folgende: ===
 
 * es macht mir einfach viel mehr Spaß so zu programmieren (jedenfalls sobald man mal über die Erste Hürde von TDD drüber ist)
 * ich bin sicher: geschriebene Software bekommt <strike>fast</strike> schon automatisch eine bessere Architektur/Design, zumindest auf unterster Ebene (also für alle Klassen innerhalb eines  Packages oder eines Modules )  
