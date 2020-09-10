@@ -34,5 +34,13 @@ Denn dann ist TDD:
 
 Wer sich an so einem "dicken Brett" mit TDD versuchen will, der muss schon sehr TDD-Sattelfest sein und die Randbedingungen (Zeit, Geld) müssen außerdem noch stimmen. 
 
+Ich möchte mit euch eine Wette abschließen:
+
+Ich wette, dass es keinem von euch gelingt im großen weiten Internet eine Empfehlung eines SWentwickler, der sich ernsthaft und tief mit TDD auseinandergesetzt hat, zu finden, die bei neuen Projekt ausdrücklich von TDD abrät.
+
+Gegenprobe: es ist rel. leicht Aussagen zu finden, die von dieser oder jeder SW-Technologie, Architekturstil, Programmiersprache etc. ausdrücklich und auch begründet abraten. Außer bei TDD (angewendet bei neuen Projekten) eben.
+
+
+
 
 
