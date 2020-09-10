@@ -1,10 +1,10 @@
-===Aus [https://langlebige-softwarearchitekturen.de/] Abschnitt 9.1.1: ===
+===Aus [https://langlebige-softwarearchitekturen.de Langlebige Softwarearchitekturen ] Abschnitt 9.1.1: ===
 
 "Für Klassen, die in Zyklen sind, existieren in den meisten Systemen keine direkten Unit-Testklassen. Wollte man die Unit Tests program- mieren, müsste man alle im Zyklus verflochtenen Klassen durch einen Mock ersetzen oder Objekte von ihnen erzeugen. Das ist sehr viel Auf- wand, den die meisten Entwicklungsteams und Projektleiter scheuen."
 
 ;Bodos Kommentar: 
 :Das heißt im Umkehrschluss: wenn ich mit TDD anfange, kann mir das nicht passieren. Im Gegenteil: TDD hindert mich direkt daran, solche Fehler zu machen und zwingt mich, vor schreiben von Classen und Methode mir Gedanken über die Microarchitektur (also die Architektur von Klassen, die zu einem Bounded Context gehören, die zu einem Package gehören oder sonst eng zusammengehören.)
 
-== aus Test-Driven Java Development - Second Edition  ==
+== aus [https://www.packtpub.com/product/test-driven-java-development-second-edition/9781788836111 Test-Driven Java Development - Second Edition]  Kapitel 1 , Abschnitt "Why TDD?"==
 
 "It's not an easy thing to master TDD. Even after learning all the theory and going through best practices and anti-patterns, the journey is only just beginning. TDD requires time and a lot of practice. It's a long trip that does not stop with this book. As a matter of fact, it never truly ends. There are always new ways to become more proficient and faster. However, even though the cost is high, the benefits are even higher. '''People who have spent enough time with TDD claim that there is no other way to develop a software.''' We are one of them and we're sure that you will be too."
