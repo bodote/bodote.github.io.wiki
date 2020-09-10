@@ -5,8 +5,8 @@ Gut, dann ist  diese Hürde ja schon mal  aus dem Weg geräumt.
 === Meine Motivation, TDD wo immer erlaubt und möglich einzusetzen, ist folgende: ===
 
 * es macht mir einfach viel mehr Spaß so zu programmieren 
-* ich bin sicher: geschriebene Software bekommt <strike>fast</strike> schon automatisch eine bessere Architektur/Design, zumindest auf unterster Ebene (also für alle Klassen innerhalb eines  Packages oder eines Modules )  
-* definitiv geringere Zeitaufwand gegenüber nachträglich gebauten Unittests:
+* ich bin sicher: mit TDD geschriebene Software bekommt <strike>fast</strike> schon automatisch eine bessere Architektur/Design, zumindest auf unterster Ebene (also für alle Klassen innerhalb eines  Packages oder eines Modules )  
+* mit TDD ergibt sich ein geringere Zeitaufwand gegenüber nachträglich gebauten Unittests:
 ** Weil ich dann während des Schreibens der eigentlich Klasse/Methode ja keine '''manuellen''' Test mehr mache. 
 ** Denn: wenn ich noch keinen Unittest habe, wie teste ich eine Klasse/Methode die ich grad geschrieben oder verändert hat?  durch bloses hinschauen (ist fehleranfällig) oder durch manuelles Testen, das kostet jedes mal wieder Zeit! 
 ** Weil ich gedanklich praktisch gleichzeitig eigentlichen Code und TestCode erfinde, ich bin also beim schreiben des Tests schon gedanklich in der Thematik drin bin. 
