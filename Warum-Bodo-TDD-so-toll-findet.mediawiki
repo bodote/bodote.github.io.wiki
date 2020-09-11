@@ -21,7 +21,7 @@ Gut, dann ist  diese Hürde ja schon mal  aus dem Weg geräumt.
 
 * wenn es schon nennenswert Codeteile gibt, die ohne Unittests sind
 * wenn diese Codeteile geändert werden müssen
-* wenn es keine Option ist, neue Funktionen mit komplett neuen Klassen/Modulen zur realisieren, sondern alte Klassen erweitert werden müssen.
+* wenn es keine Option ist, neue Features mit komplett neuen Klassen/Modulen zur realisieren, sondern alte Klassen erweitert werden müssen.
 ... ganz ehrlich: dann hab ich auch keine Lust auf TDD, denn das ist dann nur noch frustrierender.
 
 
