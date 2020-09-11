@@ -24,6 +24,11 @@ Gut, dann ist  diese Hürde ja schon mal  aus dem Weg geräumt.
 * wenn es keine Option ist, neue Funktionen mit komplett neuen Klassen/Modulen zur realisieren, sondern alte Klassen erweitert werden müssen.
 ... ganz ehrlich: dann hab ich auch keine Lust auf TDD, denn das ist dann nur noch frustrierender.
 
+=== Wo ich TDD schwierig finde, es aber gerne besser machen möchte ===
+* bei (Script) - Code der direkt auf betriebssystemnahen Funktionen operiert
+* beim testen von Networking oder bei DB- Code
+Wenn es nicht einfach gelingt, die externen Dinge (als z.B. betriebssystemnahen Funktionen) sinnvoll zu mocken.
+
 Denn dann ist TDD:
 
 * extrem mühsam: ich muss mich in Codeteile von anderen Entwickler reindenken, ohne Unittest und ohne Doku ist das doppelt schwer
