@@ -22,3 +22,5 @@
 Industrial Case Studies] ===
 * 2,6-4,2 mal mehr Bugs , wenn KEIN TDD verwendet. oder anders gerechnet Bugrate sinkt mit TDD auf 38%-23% der Bugs als wenn TDD nicht verwendet wird
 * 15% -35% mehr Zeit für TDD notwendig.  
+
+" The results summarized ... indicate that while the development of both the systems utilizing TDD took extra time upfront the resulting quality was higher than teams that adopted a non-TDD approach by an order of at least two times. "
