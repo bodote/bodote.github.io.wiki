@@ -54,8 +54,13 @@ back. Therefore, leaving TDD practices may be as difficult as adopting them."
 
 Fazit: Empfehlung für TDD
 
-=== [http://ibiai.mg.gov.br/wp-content/uploads/2019/08/05750007-1.pdf Comparing the Defect Reduction Benefits of
-... Test-Driven Development] ===
+=== [http://ibiai.mg.gov.br/wp-content/uploads/2019/08/05750007-1.pdf Comparing the Defect Reduction Benefits of ... Test-Driven Development] ===
 
 "TDD has several purported benefits—only one of which is software defect reduction ...  We found that code inspection is more effective than
 TDD at reducing defects, but that code inspection is also more expensive to implement. We also found some evidence to indicate that TDD may result in an implementation cost savings, ..."
+
+=== [https://link.springer.com/book/10.1007%2F978-3-642-04288-1 Test-Driven Development] === 
+Empirical studies
+by Madeyski (Madeyski, 2010a) showed that TDD is
+better in producing loosely coupled software in comparison with traditional test last software development
+practice.
