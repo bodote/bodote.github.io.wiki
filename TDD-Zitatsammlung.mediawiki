@@ -37,3 +37,19 @@ tested...."
 === [https://ieeexplore.ieee.org/abstract/document/4343756 An Experimental Evaluation of the Effectiveness and Efficiency of the Test Driven Development] === 
 
 "Our results suggest that TDD helps in reducing overall development effort and improving developer's productivity whereas the code quality seems to be affected by the actual testing efforts applied during a development-style."
+
+=== Metastudie: [https://www.researchgate.net/profile/Burak_Turhan/publication/258126622_How_Effective_is_Test_Driven_Development/links/54e794320cf27a6de10a8afe/How-Effective-is-Test-Driven-Development.pdf How Effective is Test-Driven Development?] ===
+
+"Is it for everyone? 
+
+One basic fact on which almost everyone agrees is that TDD is difficult to learn. It involves
+a steep learning curve that requires skill, maturity, and time, particularly when developers
+are entrenched in the code-then-test paradigm. Better tool support for test-case generation
+and early exposure in the classroom to a test-then-code mentality may encourage TDD
+adoption."
+
+"Could it be addictive?
+
+Personal communications with TDD developers suggest that it is an addictive practice. It
+changes the way people think and their approach to coding in a way that is difficult to roll
+back. Therefore, leaving TDD practices may be as difficult as adopting them."
