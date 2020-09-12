@@ -23,3 +23,13 @@
 * 15% -35% mehr Zeit für TDD notwendig.  
 
 " The results summarized ... indicate that while the development of both the systems utilizing TDD took extra time upfront the resulting quality was higher than teams that adopted a non-TDD approach by an order of at least two times. "
+
+=== [https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?article=1027&context=csse_fac Does Test-Driven Development Really Improve Software Design Quality?] ===
+"By focusing on how TDD influences design
+characteristics, we hope to raise awareness
+of TDD as a design approach and assist
+others in decisions on whether and how to adopt
+TDD. Our results indicate that test-first programmers are more likely to write software in more and
+smaller units that are less complex and more highly
+tested. We weren’t able to confirm claims that TDD
+improves cohesion while lowering coupling..." 
