@@ -27,9 +27,7 @@
 
 " The results summarized ... indicate that while the development of both the systems utilizing TDD took extra time upfront the resulting quality was higher than teams that adopted a non-TDD approach by an order of at least two times. "
 
-=== [https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?article=1027&context=csse_fac Does Test-Driven Development Really Improve Software Design Quality?] ===
-Metastudie über 6 andere Studien: 
-
+=== Metastudie: [https://digitalcommons.calpoly.edu/cgi/viewcontent.cgi?article=1027&context=csse_fac Does Test-Driven Development Really Improve Software Design Quality?] ===
 "... Our results indicate that test-first programmers are more likely to write software in more and
 smaller units that are less complex and more highly
 tested...." 
@@ -53,3 +51,5 @@ adoption."
 Personal communications with TDD developers suggest that it is an addictive practice. It
 changes the way people think and their approach to coding in a way that is difficult to roll
 back. Therefore, leaving TDD practices may be as difficult as adopting them."
+
+Fazit: Empfehlung für TDD
