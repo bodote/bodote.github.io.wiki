@@ -1,6 +1,7 @@
 Vorweg eine Frage: Sind wir uns einig, dass Unittest mit angemessener Testabdeckung sehr wünschenswert sind ? (es geht hier zunächst mal nur um Unittest, nicht um Integrationstest oder um Akzeptanztests und der gleichen) 
 
-Gut, dann ist  diese Hürde ja schon mal  aus dem Weg geräumt.
+Wenn nicht, dann gehe zurück auf LOS …gehe direkt dort hin, ziehe keine 4.000,- Euro ein....oder so ähnlich.
+Wenn ja: Gut, dann ist  diese Hürde ja schon mal  aus dem Weg geräumt.
 
 === Meine Motivation, TDD wo immer erlaubt und möglich einzusetzen, ist folgende: ===
 
